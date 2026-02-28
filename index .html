@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krafty Kitchen | Luxury Dining</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#0f0f0f;
+color:white;
+}
+
+/* NAVBAR */
+
+header{
+position:fixed;
+width:100%;
+top:0;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(10px);
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 60px;
+z-index:1000;
+}
+
+header h1{
+font-family:'Playfair Display',serif;
+color:#d4af37;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#d4af37;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+url('hero.jpg') center/cover no-repeat;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h2{
+font-size:60px;
+font-family:'Playfair Display',serif;
+color:#d4af37;
+}
+
+.hero p{
+margin:20px 0;
+font-size:20px;
+}
+
+.btn{
+padding:12px 30px;
+background:linear-gradient(45deg,#d4af37,#b8860b);
+border:none;
+color:black;
+font-weight:600;
+border-radius:30px;
+cursor:pointer;
+margin-top:20px;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+/* SECTION */
+
+section{
+padding:100px 20px;
+text-align:center;
+}
+
+.section-title{
+font-family:'Playfair Display',serif;
+font-size:40px;
+color:#d4af37;
+margin-bottom:40px;
+}
+
+/* MENU SECTION */
+
+.menu-btn{
+background:linear-gradient(45deg,#d4af37,#b8860b);
+border:none;
+padding:15px 40px;
+border-radius:30px;
+font-weight:600;
+cursor:pointer;
+margin-bottom:40px;
+transition:0.3s;
+}
+
+.menu-btn:hover{
+transform:scale(1.05);
+}
+
+.menu-content{
+max-height:0;
+overflow:hidden;
+transition:max-height 0.8s ease;
+}
+
+.menu-content.active{
+max-height:3000px;
+}
+
+.menu-item{
+display:flex;
+align-items:center;
+background:#1a1a1a;
+margin:20px auto;
+max-width:800px;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 0 20px rgba(0,0,0,0.6);
+}
+
+.menu-item img{
+width:200px;
+height:150px;
+object-fit:cover;
+}
+
+.menu-item div{
+padding:20px;
+text-align:left;
+}
+
+.menu-item h3{
+color:#d4af37;
+margin-bottom:5px;
+}
+
+.menu-item span{
+display:inline-block;
+margin-top:10px;
+background:#d4af37;
+color:black;
+padding:5px 15px;
+border-radius:20px;
+font-weight:bold;
+}
+
+/* FOOTER */
+
+footer{
+background:black;
+padding:30px;
+text-align:center;
+color:#d4af37;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero h2{
+font-size:35px;
+}
+
+.menu-item{
+flex-direction:column;
+}
+
+.menu-item img{
+width:100%;
+height:200px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Krafty Kitchen</h1>
+<nav>
+<a href="#">Home</a>
+<a href="#menu">Menu</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h2>Where Taste Meets Elegance</h2>
+<p>Premium Family Restaurant & Cafe in Sasaram</p>
+</div>
+</section>
+
+<section id="menu">
+<h2 class="section-title">Our Menu</h2>
+
+<button class="menu-btn" onclick="toggleMenu()">View Full Menu</button>
+
+<div id="menuContent" class="menu-content">
+
+<div class="menu-item">
+<img src="biryani.jpg">
+<div>
+<h3>Chicken Biryani</h3>
+<p>Rich aromatic basmati rice with juicy chicken</p>
+<span>₹260</span>
+</div>
+</div>
+
+<div class="menu-item">
+<img src="pizza.jpg">
+<div>
+<h3>Paneer Pizza</h3>
+<p>Cheesy delight with fresh toppings</p>
+<span>₹199</span>
+</div>
+</div>
+
+<div class="menu-item">
+<img src="manchurian.jpg">
+<div>
+<h3>Chicken Manchurian</h3>
+<p>Spicy Indo-Chinese favourite</p>
+<span>₹190</span>
+</div>
+</div>
+
+<div class="menu-item">
+<img src="specialbiryani.jpg">
+<div>
+<h3>Special Chicken Biryani</h3>
+<p>Chef’s premium special recipe</p>
+<span>₹280</span>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact Us</h2>
+<p>Front of Bijli office, near petrol pump, Fazalganj, Sasaram, Bihar 821115</p>
+<p>Phone: 070806 97676</p>
+</section>
+
+<footer>
+© 2026 Krafty Kitchen. All Rights Reserved.
+</footer>
+
+<script>
+function toggleMenu() {
+const menu = document.getElementById("menuContent");
+menu.classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
